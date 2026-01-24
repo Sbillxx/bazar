@@ -1,12 +1,18 @@
 {
-  "functions": {
-    "index.php": {
-      "runtime": "vercel-php@0.7.0"
+  "builds": [
+    {
+      "src": "index.php",
+      "use": "vercel-php@0.7.0"
     },
-    "admin/*.php": {
-      "runtime": "vercel-php@0.7.0"
+    {
+      "src": "admin/*.php",
+      "use": "vercel-php@0.7.0"
+    },
+    {
+      "src": "config/*.php",
+      "use": "vercel-php@0.7.0"
     }
-  },
+  ],
   "routes": [
     {
       "src": "/public/(.*)",

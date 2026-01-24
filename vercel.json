@@ -1,18 +1,9 @@
 {
-  "builds": [
-    {
-      "src": "index.php",
-      "use": "vercel-php@0.7.0"
-    },
-    {
-      "src": "admin/*.php",
-      "use": "vercel-php@0.7.0"
-    },
-    {
-      "src": "config/*.php",
-      "use": "vercel-php@0.7.0"
+  "functions": {
+    "api/*.php": {
+      "runtime": "php-8.2"
     }
-  ],
+  },
   "routes": [
     {
       "src": "/public/(.*)",
@@ -24,7 +15,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/index.php"
+      "dest": "/api/index.php"
     }
   ]
 }

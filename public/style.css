@@ -76,7 +76,7 @@ body {
     justify-content: center;
     text-align: center;
     background: radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent),
-                radial-gradient(circle at bottom left, rgba(99, 102, 241, 0.1), transparent);
+        radial-gradient(circle at bottom left, rgba(99, 102, 241, 0.1), transparent);
 }
 
 .hero h1 {
@@ -84,6 +84,7 @@ body {
     margin-bottom: 1rem;
     background: linear-gradient(to right, #fff, var(--primary));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -171,4 +172,105 @@ body {
 .btn-detail:hover {
     background: var(--primary);
     color: white;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 1rem !important;
+        flex-direction: column !important;
+        gap: 1rem !important;
+        height: auto !important;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        margin: 0 !important;
+    }
+
+    .nav-links a {
+        margin: 0 !important;
+        font-size: 0.85rem;
+        padding: 6px 10px;
+    }
+
+    .btn-admin {
+        padding: 6px 12px !important;
+    }
+
+    .hero {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem !important;
+        line-height: 1.2;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        margin-top: 10px;
+        gap: 15px;
+        padding: 0 1rem;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .stat-card h3 {
+        font-size: 2rem;
+    }
+
+    .hero-info {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 0.9rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Extra Small Devices Fix (< 461px) */
+@media (max-width: 461px) {
+    .navbar {
+        padding: 0.8rem 0.5rem !important;
+    }
+
+    .nav-links {
+        gap: 8px !important;
+    }
+
+    .nav-links a {
+        font-size: 0.75rem !important;
+        padding: 4px 6px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem !important;
+    }
+
+    .stat-card h3 {
+        font-size: 1.8rem !important;
+    }
+
+    .stat-card p {
+        font-size: 0.8rem;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+        text-align: center;
+    }
 }
